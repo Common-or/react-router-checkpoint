@@ -2,6 +2,9 @@
 
 A simple React app to list favorite movies and TV shows, add new ones, filter them, and open a page with the description and trailer for each movie.
 
+- Live: https://react-router-checkpoint-five.vercel.app
+- Repository: https://github.com/Common-or/react-router-checkpoint
+
 ## Run locally
 
 ```bash
